@@ -1,0 +1,12 @@
+{
+  "name": "cicd-deployment-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
