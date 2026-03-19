@@ -1,13 +1,35 @@
 # CI/CD Deployment Demo
 
-A simple Node app packaged with Docker, GitHub Actions, and deployment scaffolding.
+A deployment-focused project that shows how a simple application can be packaged, tested, containerized, and pushed through an automated delivery workflow.
 
-## What this repo shows
+## Why this project matters
 
-- Dockerized application
-- GitHub Actions pipeline for build and deploy flow
-- Example deploy script
-- Basic health and logging endpoints
+- Shows ownership beyond writing application code
+- Demonstrates DevOps awareness expected in modern full stack and backend roles
+- Provides a concrete example of build, test, deploy, and monitoring flow
+
+## What is included
+
+- Dockerized Node application
+- GitHub Actions workflow triggered on push to `main`
+- Basic test step in the CI pipeline
+- Example deployment script
+- Health and log endpoints for operational visibility
+
+## CI/CD flow
+
+1. Checkout repository
+2. Install dependencies
+3. Run tests
+4. Build Docker image
+5. Trigger deploy script
+
+## Operational thinking demonstrated
+
+- shipping with containerization
+- automating verification before deploy
+- exposing health endpoints for uptime checks
+- keeping deployment steps reproducible
 
 ## Local run
 
@@ -15,10 +37,15 @@ A simple Node app packaged with Docker, GitHub Actions, and deployment scaffoldi
 docker compose up --build
 ```
 
-## CI flow
+## Useful endpoints
 
-1. Run on push to `main`
-2. Install dependencies
-3. Run tests
-4. Build Docker image
-5. Trigger deployment step
+- `GET /`
+- `GET /health`
+- `GET /logs`
+
+## Suggested next improvements
+
+- Replace the deploy placeholder with Render, Fly.io, ECS, or Kubernetes commands
+- Add rollback strategy and environment-based secrets handling
+- Add real monitoring integrations and alerting
+- Add artifact versioning and release tagging
